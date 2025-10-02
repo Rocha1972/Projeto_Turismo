@@ -1,12 +1,13 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    /* box-sizing: border-box; */
 }
 
 :root {
   font-family: "Open Sans", sans-serif;
-  background-color: #f5f4f0; 
+  background-color: #f5f4f0;
+  font-size: 16px auto;
 }
 
 #page {
@@ -26,7 +27,9 @@ h1 {
     font-weight: 750;
     color: #1b1b1b;
     line-height: auto;
-    border: #e1624f 1px solid;
+    /* border: #e1624f 1px solid; */
+    margin-top: 8px;
+    margin-bottom: 40px;
 }
 
 h3 {
@@ -35,9 +38,20 @@ h3 {
     color: #e1624f;
     line-height: auto;
     text-transform: uppercase;
-    border: #e1624f 1px solid;
+    /* border: #e1624f 1px solid; */
 }
 
-header {
-    margin: 0px;
+#image p {
+    margin-top: 24px;
+    text-align: center;
+    
+
+}
+
+hr {
+    margin: 40px auto 40px ;
+}
+
+#title-list {
+    margin-top: 64px;
 }
