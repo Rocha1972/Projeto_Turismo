@@ -19,15 +19,24 @@ img {
     max-width: 100%;
     height: auto;
     border-radius: 28px;
-    margin: 48px auto 20px;
+    /* margin: 48px auto 20px; */
+}
+
+main {
+    img {
+        margin: 48px auto 20px;
+    }    
+}
+
+#content-list{
+    padding: 0px 0px 14px;
 }
 
 h1 {
     font-size: 36px;
     font-weight: 750;
     color: #1b1b1b;
-    line-height: auto;
-    /* border: #e1624f 1px solid; */
+    line-height: auto;    
     margin-top: 8px;
     margin-bottom: 40px;
 }
