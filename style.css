@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  font-family: "Open Sans", sans-serif;
+  background-color: #f5f4f0; 
+}
+
+#page {
+    box-sizing: border-box;
+    max-width: 1280px;
+    margin: 88px auto auto ;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 28px;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 750;
+    color: #1b1b1b;
+    line-height: auto;
+    border: #e1624f 1px solid;
+}
+
+h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #e1624f;
+    line-height: auto;
+    text-transform: uppercase;
+    border: #e1624f 1px solid;
+}
+
+header {
+    margin: 0px;
+}
