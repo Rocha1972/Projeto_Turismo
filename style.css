@@ -107,3 +107,31 @@ ul li + li + li{
     color: #e95e10;
 }
 
+#bom-para-1 li{
+    color: #0c51a7;
+}
+
+#bom-para-2 li{
+    color: #0c51a7;
+}
+
+#description {
+    margin-top: 40px;
+    /* margin-bottom: 64px; */
+    text-align: center;
+  }
+
+footer {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+    text-align: center;
+    
+    color: #333333;
+    margin: 65px auto 48px;
+}
+
+footer img {
+    width: 22px;
+    height: 22px;
+    vertical-align: -4px;    
+}
