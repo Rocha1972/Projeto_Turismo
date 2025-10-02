@@ -7,19 +7,20 @@
 :root {
   font-family: "Open Sans", sans-serif;
   background-color: #f5f4f0;
-  font-size: 16px auto;
+  
 }
 
 #page {
     box-sizing: border-box;
     max-width: 1280px;
-    margin: 88px auto auto ;
+    margin: 88px auto auto;
 }
 
 img {
     max-width: 100%;
     height: auto;
     border-radius: 28px;
+    margin: 48px auto 20px;
 }
 
 h1 {
@@ -51,9 +52,18 @@ h3 {
     /* border: #e1624f 1px solid; */
 }
 
+p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #4f4f4f;
+    line-height: auto;
+}
+
 #image p {
+    font-size: 16px;
     margin-top: 24px;
     text-align: center;
+    font-style: italic;
 }
 
 hr {
@@ -62,4 +72,5 @@ hr {
 
 #title-list {
     margin-top: 64px;
+    margin-bottom: 16px;
 }
