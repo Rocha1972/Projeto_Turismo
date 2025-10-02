@@ -1,7 +1,6 @@
 * {
     margin: 0;
-    padding: 0;
-    /* box-sizing: border-box; */
+    padding: 0;    
 }
 
 :root {
@@ -35,6 +34,7 @@ h1 {
 
 h2 {
     font-size: 32px;
+    text
     font-weight: 700;
     color: #1b1b1b;
     line-height: auto;
@@ -59,6 +59,11 @@ p {
     line-height: auto;
 }
 
+#list p + p {
+    font-weight: 700;
+    color: #333;
+}
+
 #image p {
     font-size: 16px;
     margin-top: 24px;
@@ -74,3 +79,22 @@ hr {
     margin-top: 64px;
     margin-bottom: 16px;
 }
+
+ul {
+    font-weight: 700;
+    padding-top: 3px;
+    padding-left: 28px;
+}
+
+ul li {
+    color: #591b98;
+}
+
+ul li + li {
+    color : #e5245e;
+}
+
+ul li + li + li{
+    color: #e95e10;
+}
+
