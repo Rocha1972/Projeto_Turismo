@@ -43,11 +43,9 @@ h1 {
 
 h2 {
     font-size: 32px;
-    text
     font-weight: 700;
     color: #1b1b1b;
     line-height: auto;
-    /* border: #e1624f 1px solid; */
     margin-top: 2px;
     margin-bottom: 8px;
 }
@@ -58,8 +56,7 @@ h3 {
     color: #e1624f;
     line-height: auto;
     text-transform: uppercase;
-    /* border: #e1624f 1px solid; */
-}
+  }
 
 p {
     font-size: 16px;
@@ -117,7 +114,6 @@ ul li + li + li{
 
 #description {
     margin-top: 40px;
-    /* margin-bottom: 64px; */
     text-align: center;
   }
 
